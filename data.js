@@ -13,7 +13,7 @@ window.PORTFOLIO_DATA = {
   },
   about: {
     short: "MS Data Science and Analytics @ Georgia State (Robinson College of Business). Building production GenAI systems & evaluation frameworks. Graduating Dec 2026.",
-    long: "I work on production AI systems, currently designing multi-agent evaluation frameworks for enterprise LLMs at Truist. Before this: one year as a data analyst and an undergraduate degree in electronics and telecom engineering. Now pursuing an M.S. in Data Science and Analytics with a 4.0 GPA.",
+    long: "I work on production AI systems, currently designing multi-agent evaluation frameworks for enterprise LLMs at Truist. Before this: one year as a data scientist and an undergraduate degree in electronics and telecom engineering. Now pursuing an M.S. in Data Science and Analytics with a 4.0 GPA.",
   },
   rotators: [
     "Data Scientist",
@@ -55,7 +55,7 @@ window.PORTFOLIO_DATA = {
     },
     {
       org: "SkyHigh Adventures",
-      role: "Data Analyst",
+      role: "Data Scientist",
       period: "2023 — 2025",
       location: "Mumbai, India",
       summary: "One year of professional analytics work — SQL, dashboards, and reporting for business stakeholders.",
@@ -82,6 +82,23 @@ window.PORTFOLIO_DATA = {
     },
   ],
   projects: [
+    {
+      id: "gcdhh",
+      name: "Service Equity & Grant Intelligence Platform",
+      tagline: "AI-powered service equity & grant intelligence for GCDHH",
+      year: "2026",
+      venue: "TAG 2026 Data Challenge · GCDHH",
+      kind: "Data Challenge",
+      summary:
+        "Engineered a 6-service AI and analytics platform deployed for GCDHH to evaluate service equity across all 159 Georgia counties, synthesizing Census ACS, BLS, CDC PLACES, RSA-911, and GVRA data.",
+      highlights: [
+        "Architected an autonomous grant-discovery engine using Claude tool calling and Tavily Search, featuring an 8-category retrieval pipeline, 100-point weighted relevance scoring, fuzzy deduplication, and automated reporting.",
+        "Implemented a priority-scoring model leveraging 1,000-resample bootstrapped confidence intervals and LLM analytics to surface key resource allocation gaps.",
+        "Improved system reliability by debugging and resolving critical data-integrity issues within scheduled asynchronous deduplication workflows.",
+      ],
+      stack: ["Python", "FastAPI", "Claude API", "Tavily", "SQLAlchemy", "RapidFuzz", "React", "TypeScript"],
+      links: [],
+    },
     {
       id: "medsift",
       name: "MedSift AI",
