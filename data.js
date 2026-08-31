@@ -56,15 +56,15 @@ window.PORTFOLIO_DATA = {
     {
       org: "SkyHigh Adventures",
       role: "Data Scientist",
-      period: "2023 — 2025",
+      period: "Jun 2024 — Jul 2025",
       location: "Mumbai, India",
-      summary: "One year of professional analytics work — SQL, dashboards, and reporting for business stakeholders.",
+      summary: "Built NLP, forecasting, and recommendation models to personalize travel offerings and predict booking demand.",
       bullets: [
-        "Built end-to-end SQL pipelines feeding executive dashboards.",
-        "Partnered with business teams to translate ambiguous asks into measurable KPIs.",
-        "Automated recurring reports, freeing 10+ analyst hours per week.",
+        "Developed NLP pipelines using TF-IDF, transformer embeddings, and sentiment analysis on 10K+ customer reviews and inquiries, extracting traveler intent and preference signals that improved campaign personalization by 15%.",
+        "Experimented with LSTM-based forecasting models built in TensorFlow to predict seasonal booking demand across 12 months of travel data, improving forecast accuracy by 18% versus baseline statistical models.",
+        "Created recommendation models using booking history, customer segments, and destination preferences, deploying them via FastAPI on AWS Lambda, which contributed to a 10% increase in seasonal package revenue through personalized suggestions.",
       ],
-      stack: ["SQL", "Python", "Power BI", "Excel"],
+      stack: ["Python", "TensorFlow", "NLP", "FastAPI", "AWS Lambda"],
     },
   ],
   education: [
