@@ -36,7 +36,7 @@ window.PORTFOLIO_DATA = {
   stats: [
     { label: "GPA", value: "4.0 / 4.0" },
     { label: "Graduating", value: "Dec 2026" },
-    { label: "Open-source projects", value: "4" },
+    { label: "Open-source projects", value: "5" },
   ],
   experience: [
     {
@@ -166,6 +166,23 @@ window.PORTFOLIO_DATA = {
       ],
       stack: ["XGBoost", "Docker", "GitHub Actions", "Python"],
       links: [{ label: "Live", href: "https://aria-pi-blond.vercel.app" }, { label: "GitHub", href: "https://github.com/Tejasvaidya10/ARIA" }],
+    },
+    {
+      id: "voxverity",
+      name: "VoxVerity",
+      tagline: "Audio deepfake detection research & robustness study",
+      year: "2026",
+      venue: "Personal research project",
+      kind: "Research",
+      summary:
+        "A research study on why audio deepfake detectors that look great on benchmarks collapse on real-world audio — and an attempt to fix it.",
+      highlights: [
+        "Evaluated an audio deepfake detector across out-of-domain datasets to diagnose a 13.34% real-world Equal Error Rate (EER) gap, successfully reducing it to 11.30% by deploying targeted audio-augmentations to disrupt spurious channel-quality shortcuts.",
+        "Engineered a fully reproducible, config-driven ML pipeline featuring an LLM-based explainability framework (achieving 4.4+/5 in rationale faithfulness) and documented the findings via a formal technical report and model card.",
+        "Ran a pre-registered fine-tuning experiment on the SSL front-end that regressed performance (24.40% EER) — reported as a decisive negative result showing the frozen front-end was the primary source of robustness.",
+      ],
+      stack: ["PyTorch", "Transformers", "Claude API", "scikit-learn", "Python"],
+      links: [{ label: "GitHub", href: "https://github.com/Tejasvaidya10/VoxVerity" }],
     },
   ],
   skills: {
